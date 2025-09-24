@@ -1,0 +1,108 @@
+/* * header {
+    box-sizing: border-box;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: ;
+    align-items: center;
+
+
+}
+
+.logo {
+
+    width: 50%;
+
+}
+
+.list {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    width: 90%;
+
+
+}
+
+.li {
+    justify-content: center;
+    padding-right: 15px;
+}
+
+.form {
+    width: 60%;
+    display: flex;
+    justify-content: end;
+
+}
+
+
+.ser {
+    height: 50px;
+
+    font-size: 20px;
+    align-items: center;
+
+}
+
+.try {
+    width: 150px;
+    height: 50px;
+    color: aliceblue;
+    font-size: 15px;
+    background-color: blue;
+} */
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+ header{
+    height: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+ }
+ .list{
+    display: flex;
+ 
+ }
+ .share .list a {
+   text-decoration: none;
+   color: rgb(61, 57, 57);
+   
+ }
+ .share{
+    display: flex;
+   align-items: center;
+ }
+ .share .list li{
+    padding: 0px 20px ;
+    list-style: none;
+ } 
+ .third .ser {
+    padding: 13px 40px 13px 15px;
+    background-color: antiquewhite;
+    border-radius: 5px;
+    border: none;
+    
+
+ }
+ .third .two{
+    background-color: blue;
+    color: aliceblue;
+    text-decoration: none;
+    padding: 10px 20px ;
+    border-radius: 5px ;
+    transition:0.4s;
+ }
+ .third .two:hover{
+    background-color: green ;
+    color: aqua;
+ }
+ .third .ser:focus{
+    background-color: black;
+    color: white;
+ }
+

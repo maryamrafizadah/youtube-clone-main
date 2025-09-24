@@ -1,0 +1,303 @@
+Html
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration part</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"/>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <div id="container">
+      <div class="leftside">
+        <div class="l-side-header">
+          <img src="./photos/logo.png" alt="Logo" />
+        </div>
+
+        <div class="padd">
+          <div class="l-side-main">
+            <div class="l-side-main-top">
+              <h1>Sign in</h1>
+              <span>
+               Don’t have an account?<a href="#">Create now</a>
+              </span>
+            </div>
+
+            <div class="l-side-main-center">
+              <div class="l-side-main-center-oneinput">
+                <label for="email">E-mail</label>
+                <input type="email" placeholder="example@gmail.com" required />
+              </div>
+
+              <div class="l-side-main-center-twoinput">
+                <label for="password">Password</label>
+                <div class="password-wrapper">
+                  <input
+                    type="password"
+                    placeholder="@#*%"
+                    id="password"
+                    required
+                  />
+                  <button type="button" id="togglePassword">
+                    <i class="fa fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="l-side-main-center-threeinput">
+                <label>
+                  <input type="checkbox" /> Remember me
+                </label>
+                <a href="#">Forgot Password?</a>
+              </div>
+
+              <div class="left-side-register">
+                <button>Sign in</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="l-side-footer">
+            <div class="l-side-footer-hr">
+              <div class="separator">
+                <div class="line"></div>
+                <span>OR</span>
+                <div class="line"></div>
+              </div>
+            </div>
+
+            <div class="l-side-footer-google">
+              <img src="/photos/google.png" alt="Google" />
+              <span>Continue with Google</span>
+            </div>
+
+            <div class="l-side-footer-facebook">
+              <img src="/photos/facebook.png" alt="Facebook" />
+              <span>Continue with Facebook</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rightside">
+        <div class="r-side-header">
+            <img src="./photos/supportlogo.png" alt="supportlogo">
+            <span>Support</span>
+        </div>
+
+        <div class="rs-main">
+            
+        </div>
+      </div>
+    </div>
+    
+    
+
+
+
+    <script>
+      const togglePassword = document.querySelector("#togglePassword");
+      const password = document.querySelector("#password");
+      const icon = togglePassword.querySelector("i");
+
+      togglePassword.addEventListener("click", function () {
+        const type =
+          password.getAttribute("type") === "password" ? "text" : "password";
+        password.setAttribute("type", type);
+
+        icon.classList.toggle("fa-eye");
+        icon.classList.toggle("fa-eye-slash");
+      });
+    </script>
+
+
+  </body>
+</html>
+
+
+
+CSS
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+#container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100dvh;
+  width: 100dvw;
+  background-color: #ffffff;
+}
+.leftside {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  background-color: #ffffff;
+  width: 450px;
+  height: 631px;
+}
+.l-side-header img {
+  width: 25%;
+}
+.padd {
+  padding-inline: 40px;
+}
+.l-side-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.l-side-main-top {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.l-side-main-top h1 {
+  font-size: 32px;
+}
+.l-side-main-top span {
+  font-size: 12px;
+}
+.l-side-main-top a {
+  color: #1C4532;
+}
+.l-side-main-center {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.l-side-main-center-oneinput,
+.l-side-main-center-twoinput {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.l-side-main-center-oneinput input,
+.l-side-main-center-twoinput input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+label {
+  font-size: 12px;
+  display: flex;
+  gap: 5px;
+
+}
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.password-wrapper input {
+  width: 100%;
+}
+.password-wrapper button {
+  position: absolute;
+  right: 10px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #333;
+}
+.l-side-main-center-threeinput {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.l-side-main-center-threeinput a {
+  color: #1C4532;
+  font-size: 12px;
+}
+.left-side-register button {
+  padding: 10px;
+  width: 100%;
+  border: 1px solid #11aa84;
+  border-radius: 8px;
+  background-color:#1C4532;
+  color: #ffffff;
+  font-size: 15px;
+}
+.separator {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+  color: #6b7280;
+  font-size: 10px;
+}
+.separator .line {
+  flex-grow: 1;
+  height: 1px;
+  background: #d1d5db;
+}
+.separator span {
+  margin: 0 10px;
+}
+
+.l-side-footer-google{
+  margin-bottom: 20px;
+}
+
+.l-side-footer-google,
+.l-side-footer-facebook {
+  border: 1px solid #ccc;
+  border-radius: 45px;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  justify-content: center;
+  align-items: center;
+}
+.l-side-footer-google span,
+.l-side-footer-facebook span {
+  font-size: 11px;
+  color: #6b7280;
+}
+.l-side-footer-google img,
+.l-side-footer-facebook img {
+  width: 18%;
+}
+.rightside {
+  background-color: #1C4532;
+  width: 520px;
+  height: 640px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.r-side-header{
+  display: flex;
+  flex-direction: row;
+  justify-items: center;
+  align-items: center;
+  gap: 5px;
+  color: white;
+  font-size: 18px;
+  margin-bottom: 53px;
+}
+  
+.rs-main{
+  background-color: #F7FAFC;
+  width: 355px;
+  height: 234px;
+  border: 1px solid;
+  border-radius: 10px;
+}

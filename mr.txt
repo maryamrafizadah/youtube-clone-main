@@ -1,0 +1,85 @@
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop (master)
+$ cd Desktop/LayoutStructureForWebsite
+bash: cd: Desktop/LayoutStructureForWebsite: No such file or directory
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop (master)
+$ cd LayoutStructureForWebsite
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (main)
+$ git init
+Reinitialized existing Git repository in C:/Users/User/Desktop/LayoutStructureForWebsite/.git/
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (main)
+$ ^[[200~git remote add origin https://github.com/Peerstack-s-Team/LayoutStructureForWebsite.git
+bash: $'\E[200~git': command not found
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (main)
+$ git remote add origin https://github.com/Peerstack-s-Team/LayoutStructureForWebsite.git
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (main)
+$ git fetch origin
+remote: Enumerating objects: 33, done.
+remote: Counting objects: 100% (33/33), done.
+remote: Compressing objects: 100% (30/30), done.
+remote: Total 33 (delta 4), reused 24 (delta 1), pack-reused 0 (from 0)
+Unpacking objects: 100% (33/33), 8.00 KiB | 116.00 KiB/s, done.
+From https://github.com/Peerstack-s-Team/LayoutStructureForWebsite
+ * [new branch]      featurePageStructureBYIlqarFarhadov -> origin/featurePageStructureBYIlqarFarhadov
+ * [new branch]      featurePageStructureByMiri -> origin/featurePageStructureByMiri
+ * [new branch]      featurePageStructureByNijat -> origin/featurePageStructureByNijat
+ * [new branch]      featurePageStructureByZeka -> origin/featurePageStructureByZeka
+ * [new branch]      main       -> origin/main
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (main)
+$ git checkout -b main origin/main
+branch 'main' set up to track 'origin/main'.
+Already on 'main'
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (main)
+$ git  branch -a
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/featurePageStructureBYIlqarFarhadov
+  remotes/origin/featurePageStructureByMiri
+  remotes/origin/featurePageStructureByNijat
+  remotes/origin/featurePageStructureByZeka
+  remotes/origin/main
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (main)
+$ git checkout -b featurePageStructureByMaryam
+Switched to a new branch 'featurePageStructureByMaryam'
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (featurePageStructureByMaryam)
+$ git add .
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (featurePageStructureByMaryam)
+$ git commit -m "Öz layihəmi my-layout budağında əlavə etdim"
+[featurePageStructureByMaryam 92c4155] Öz layihəmi my-layout budağında əlavə etdim
+ 2 files changed, 161 insertions(+)
+ create mode 100644 index.html
+ create mode 100644 style.css
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (featurePageStructureByMaryam)
+$ git push origin my-layout
+error: src refspec my-layout does not match any
+error: failed to push some refs to 'https://github.com/Peerstack-s-Team/LayoutStructureForWebsite.git'
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (featurePageStructureByMaryam)
+$ git push origin ^C
+
+User@WIN-2RN71TB8P8T MINGW64 ~/Desktop/LayoutStructureForWebsite (featurePageStructureByMaryam)
+$ git push origin featurePageStructureByMaryam
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 1.28 KiB | 1.28 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'featurePageStructureByMaryam' on GitHub by visiting:
+remote:      https://github.com/Peerstack-s-Team/LayoutStructureForWebsite/pull/new/featurePageStructureByMaryam
+remote:
+To https://github.com/Peerstack-s-Team/LayoutStructureForWebsite.git
+ * [new branch]      featurePageStructureByMaryam -> featurePageStructureByMaryam
+

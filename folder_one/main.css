@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    height: 56px;
+    width: 100%;
+    align-items: center;
+}
+
+.logo {
+    width: 100%;
+    width: 360px;
+
+
+}
+
+.sign {
+    display: flex;
+
+
+}
+
+.sign .up .a {
+    text-decoration: none;
+
+
+
+}
+
+.sign .secondary .link {
+    text-decoration: none;
+    color: aliceblue;
+    padding: 10px;
+    background-color: blue;
+    border-radius: 10px;
+
+}
+
+section {
+
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(146, 129, 138);
+    height: 600px;
+}
+
+section .left_sec .primary_cta {
+
+    margin-top: 90px;
+    gap: 100px;
+    display: flex;
+
+}
+
+.left_sec .primary_cta .primary {
+    padding: 18px 50px;
+    background-color: pink;
+    border-radius: 18px;
+
+}
+
+.left_sec .primary_cta .primary a {
+    text-decoration: none;
+    color: black;
+}
+
+.left_sec .primary_cta .cta a {
+    color: black;
+    text-decoration: none;
+}
+
+.left_sec .primary_cta .cta {
+    border: black 1px solid;
+
+    border-radius: 18px;
+    padding: 18px 55px;
+
+
+}
+
+.left_sec {
+    margin-top: 90px;
+    width: 50%;
+}
+
+.left_sec .text_head {
+    font-size: 45px;
+}
+
+.left_sec .text {
+    font-size: 18px;
+
+}
+
+.right_sec {
+    margin-top: 90px;
+    width: 400px;
+    height: 400px;
+    background-color: rgb(185, 182, 178);
+    border-radius: 5px;
+}
+
+@media screen and (max-width: 420px) {
+    .sign {
+        display: none;
+    }
+}
